@@ -1,0 +1,11 @@
+{
+ "lib": "lazr_uri",
+ "top": "lazr.uri",
+ "source": "top-level re-exports",
+ "funcs": 5,
+ "consts": 1,
+ "words_after": 6,
+ "mods": [
+  "lazr.uri"
+ ]
+}
