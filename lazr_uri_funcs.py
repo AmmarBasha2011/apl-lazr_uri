@@ -1,34 +1,31 @@
 """مولّد تلقائياً — مكتبة lazr_uri لـ APL.
 
-مكتبة lazr للغة APL.
+مكتبة lazr_uri للغة APL.
 
-كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية lazr، وتُرجم كل اسم إلى مسار
-Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
+الأسماء مأخوذة من سطح الحزمة العام lazr.uri: كل اسم عام بيترجم لمسار Python كامل
+وبيشير لكائن حقيقي في الحزمة، حتى لو كان معرّف في موديول داخلي.
 """
 
 import re
 
 LAZR_URI_FUNCS = {
-    "لازر_إعداد_ينتيرفاسيس_إعداد_ستشيما_خطأ": "lazr.config.interfaces.ConfigSchemaError",
-    "لازر_إعداد_ينتيرفاسيس_إعداد_يرورس": "lazr.config.interfaces.ConfigErrors",
-    "لازر_إعداد_ينتيرفاسيس_ريديفينيد_سيكتيون_خطأ": "lazr.config.interfaces.RedefinedSectionError",
-    "لازر_إعداد_ينتيرفاسيس_ريديفينيد_مفتاح_خطأ": "lazr.config.interfaces.RedefinedKeyError",
-    "لازر_إعداد_ينتيرفاسيس_نو_إعداد_خطأ": "lazr.config.interfaces.NoConfigError",
-    "لازر_إعداد_ينتيرفاسيس_نو_كاتيجوري_خطأ": "lazr.config.interfaces.NoCategoryError",
-    "لازر_إعداد_ينتيرفاسيس_ونكنون_سيكتيون_خطأ": "lazr.config.interfaces.UnknownSectionError",
-    "لازر_إعداد_ينتيرفاسيس_ونكنون_مفتاح_خطأ": "lazr.config.interfaces.UnknownKeyError",
-    "لازر_إعداد_ينتيرفاسيس_ينفاليد_سيكتيون_اسم_خطأ": "lazr.config.interfaces.InvalidSectionNameError",
+    "لازر_يوري_ينفاليد_URI_خطأ": "lazr.uri.InvalidURIError",
+    "لازر_يوري_URI": "lazr.uri.URI",
+    "لازر_يوري_جد_وريس_ين_نص": "lazr.uri.find_uris_in_text",
+    "لازر_يوري_ميرج": "lazr.uri.merge",
+    "لازر_يوري_احذف_دوت_سيجمينتس": "lazr.uri.remove_dot_segments",
 }
 
 LAZR_URI_CONSTS = {
+    "لازر_يوري_بوسيبل_وري_ري": "lazr.uri.possible_uri_re",
 }
 
-IMPORT_MODULES = ['lazr', 'lazr.config.interfaces']
-IMPORT_CHECK = r"(?<![\w.])(?:lazr)\."
+IMPORT_MODULES = ['lazr.uri']
+IMPORT_CHECK = r"(?<![\w.])(?:lazr.uri)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 LAZR_URI_HELP = [
-    "# lazr_uri - مكتبة lazr للغة APL",
+    "# lazr_uri - مكتبة lazr_uri للغة APL",
 ]
 
 _LAZR_URI_TOKEN = re.compile(
