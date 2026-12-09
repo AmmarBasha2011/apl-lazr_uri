@@ -1,20 +1,20 @@
 {
-  "name": "lazr_uri",
-  "package": "lazr.uri",
-  "version": "1.0.0",
-  "title": "مكتبة lazr_uri — مكتبة lazr للغة APL للغة APL",
-  "description": "مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة lazr.",
-  "entry": "lazr_uri_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lazr.uri"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lazr_uri"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lazr_uri"
+ "name": "lazr_uri",
+ "package": "lazr.uri",
+ "version": "1.0.0",
+ "title": "مكتبة lazr_uri للغة APL",
+ "description": "مكتبة lazr للغة APL. كلمات عربية للغة APL تلف حزمة lazr.",
+ "entry": "lazr_uri_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lazr.uri"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lazr_uri"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lazr_uri"
 }
